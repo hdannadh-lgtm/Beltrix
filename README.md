@@ -54,13 +54,7 @@ Designed for open synchronous belt drive systems without tensioner pulleys:
   - Min Install RC = `RC - 10 mm`
   - Tensioned RC = `RC + 2 mm`
 
-## Run from Source (Optional)
 
-Requires Python 3.x on Windows:
-
-```bash
-pip install PySide6 openpyxl pyinstaller
-python beltrix.py
 
 
 
