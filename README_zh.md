@@ -1,9 +1,5 @@
 
 ---
-
-### 2. 中文版：`README_zh.md`
-
-```markdown
 # Beltrix
 
 **一款轻量、免安装的 Windows 桌面小工具，专为自行车 / 电助力自行车（E-bike）皮带传动系统计算中心距（RC）与推荐皮带长度。**
@@ -62,6 +58,6 @@
 
 需要安装 Windows 版 Python 3：
 
-```bash
+bash
 pip install PySide6 openpyxl pyinstaller
 python beltrix.py
