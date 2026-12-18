@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
-[![Release](https://img.shields.io/github/v/release/hdannadH/Beltrix?color=E5C52F&label=%E4%B8%8B%E8%BD%BD)](https://github.com/hdannadH/Beltrix/releases)
+[![Release](https://img.shields.io/github/v/release/hdannadh-lgtm/Beltrix?color=E5C52F&label=Download)](https://github.com/hdannadh-lgtm/Beltrix/releases)
 ![Platform](https://img.shields.io/badge/Platform-Windows-102538)
 ![Version](https://img.shields.io/badge/Version-v1.0.0-102538)
 
