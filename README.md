@@ -35,7 +35,8 @@ Designing or servicing belt-driven bicycles and e-bikes (such as **Gates Carbon 
 
 ## Download & Quick Start
 
-1. Go to the [Releases](https://github.com/hdannadh-lgtm/Beltrix) page.
+1. Go to the [Releases]([![Release](https://img.shields.io/github/v/release/hdannadh-lgtm/Beltrix?color=E5C52F&label=Download)](https://github.com/hdannadh-lgtm/Beltrix/releases)
+) page.
 2. Download `Beltrix.exe` (portable, no installer needed).
 3. Double-click to run.
    > *Note: On first launch, Windows SmartScreen may show a warning for unsigned indie apps. Click **More info → Run anyway**.*
